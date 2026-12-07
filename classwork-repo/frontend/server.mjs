@@ -3,10 +3,14 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
 export function createWebServer({ apiPort = 3001 } = {}) {
-  const assets = { '/': ['index.html', 'text/html; charset=utf-8'],
+  const assets = Object.assign(Object.create(null), { '/': ['index.html', 'text/html; charset=utf-8'],
     '/app.mjs': ['app.mjs', 'text/javascript; charset=utf-8'],
     '/style.css': ['style.css', 'text/css; charset=utf-8'],
-    '/student-roster-template.xlsx': ['student-roster-template.xlsx', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'] };
+    '/student-roster-template.xlsx': ['student-roster-template.xlsx', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'] });
+  const modules = [
+    'pages/session', 'pages/teacher-publish', 'pages/teacher-roster', 'pages/teacher-records', 'pages/teacher-calendar', 'pages/teacher-analytics', 'pages/teacher-report', 'pages/student-home', 'pages/student-mistakes', 'pages/student-work',
+    'navigation', 'ui', 'paper-summary', 'deadline', 'draft-session', 'recovery', 'api-client', 'mount-app'];
+  for (const name of modules) assets['/modules/'+name+'.mjs'] = ['modules/'+name+'.mjs','text/javascript; charset=utf-8'];
   return createServer(async (req, res) => {
     if (req.url.startsWith('/api/')) {
       const upstream = request({ hostname: '127.0.0.1', port: apiPort, path: req.url,

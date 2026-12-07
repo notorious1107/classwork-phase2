@@ -1,14 +1,16 @@
+import { createAccountsDao } from '../backend/dao/accounts.mjs';
+import { createAssignmentsDao } from '../backend/dao/assignments.mjs';
 import { openStore, hashPassword, publishAssignment } from '../backend/store.mjs';
 const db = await openStore(process.env.DB_PATH || 'data/classwork.sqlite', process.env.TEACHER_PASSWORD);
+const accounts = createAccountsDao(db), assignments = createAssignmentsDao(db);
 try {
   for (const [username, name] of [['student01', '小雨'], ['student02', '小明']]) {
-    if (!db.prepare('SELECT id FROM users WHERE username=?').get(username)) {
-      db.prepare("INSERT INTO users(username,name,password_hash,role,class_id) VALUES(?,?,?,'student',1)")
-        .run(username, name, await hashPassword('Student123!'));
+    if (!accounts.byUsername(username)) {
+      accounts.insertStudent({username,name,passwordHash:await hashPassword('Student123!'),classId:1});
       console.log(`已创建 ${name}：${username} / Student123!`);
     } else console.log(`${username} 已存在，保留原数据与密码。`);
   }
-  if (!db.prepare('SELECT id FROM assignments LIMIT 1').get()) {
+  if (!assignments.hasAny()) {
     publishAssignment(db, '第一份练习 · 20 以内加减');
     console.log('已发布第一份十题练习。');
   }

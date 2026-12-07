@@ -1,0 +1,1994 @@
+{
+  "cases": [
+    {
+      "id": "analytics-30",
+      "layer": "unit",
+      "file": "tests/unit/papers.test.mjs",
+      "expectation": "补练保持加减进退位、乘除运算和混合运算的括号结构，卷内无原题或重复算式",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/analytics.test.mjs",
+        "line": 30,
+        "title": "补练保持加减进退位、乘除运算和混合运算的括号结构，卷内无原题或重复算式"
+      }
+    },
+    {
+      "id": "analytics-49",
+      "layer": "http",
+      "file": "tests/http/mistakes.test.mjs",
+      "expectation": "从常错题点名预览再发布，原卷与普通预览独立，定向权限覆盖列表、读写与后来入班学生",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/analytics.test.mjs",
+        "line": 49,
+        "title": "从常错题点名预览再发布，原卷与普通预览独立，定向权限覆盖列表、读写与后来入班学生"
+      }
+    },
+    {
+      "id": "analytics-100",
+      "layer": "http",
+      "file": "tests/http/reports.test.mjs",
+      "expectation": "班级学情按原分数逐份加权，逐题区分答错、漏答、未交和数字零；订正不改变首次统计",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/analytics.test.mjs",
+        "line": 100,
+        "title": "班级学情按原分数逐份加权，逐题区分答错、漏答、未交和数字零；订正不改变首次统计"
+      }
+    },
+    {
+      "id": "analytics-132",
+      "layer": "http",
+      "file": "tests/http/reports.test.mjs",
+      "expectation": "学情按北京时间发布日期包含起止日，默认最近七日；空均分和零分不同，筛选严格校验",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/analytics.test.mjs",
+        "line": 132,
+        "title": "学情按北京时间发布日期包含起止日，默认最近七日；空均分和零分不同，筛选严格校验"
+      }
+    },
+    {
+      "id": "analytics-155",
+      "layer": "http",
+      "file": "tests/http/reports.test.mjs",
+      "expectation": "20题综合卷与50题括号卷按实际题量统计，第50题订正不影响首次答案",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/analytics.test.mjs",
+        "line": 155,
+        "title": "20题综合卷与50题括号卷按实际题量统计，第50题订正不影响首次答案"
+      }
+    },
+    {
+      "id": "analytics-175",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "迁入旧班的难度、题量、草稿、原成绩保持不变，转班后历史名单与旧报告一致",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/analytics.test.mjs",
+        "line": 175,
+        "title": "迁入旧班的难度、题量、草稿、原成绩保持不变，转班后历史名单与旧报告一致"
+      }
+    },
+    {
+      "id": "api-11",
+      "layer": "unit",
+      "file": "tests/unit/papers.test.mjs",
+      "expectation": "题目符合范围、配比与去重规则",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 11,
+        "title": "题目符合范围、配比与去重规则"
+      }
+    },
+    {
+      "id": "api-23",
+      "layer": "unit",
+      "file": "tests/unit/papers.test.mjs",
+      "expectation": "三种题型的所有题量均为不重复整数题，混合题包含四则与括号",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 23,
+        "title": "三种题型的所有题量均为不重复整数题，混合题包含四则与括号"
+      }
+    },
+    {
+      "id": "api-46",
+      "layer": "http",
+      "file": "tests/http/submissions.test.mjs",
+      "expectation": "可选题型题量：12/20 草稿重启恢复、比例评分及错误参数",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 46,
+        "title": "可选题型题量：12/20 草稿重启恢复、比例评分及错误参数"
+      }
+    },
+    {
+      "id": "api-107",
+      "layer": "http",
+      "file": "tests/http/assignments.test.mjs",
+      "expectation": "北京时间截止：精确边界、逾期草稿、已交回看及持久化",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 107,
+        "title": "北京时间截止：精确边界、逾期草稿、已交回看及持久化"
+      }
+    },
+    {
+      "id": "api-127",
+      "layer": "http",
+      "file": "tests/http/assignments.test.mjs",
+      "expectation": "显式时区转换，空值和错误日期校验",
+      "parent": "api-107",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 127,
+        "title": "显式时区转换，空值和错误日期校验"
+      }
+    },
+    {
+      "id": "api-143",
+      "layer": "http",
+      "file": "tests/http/assignments.test.mjs",
+      "expectation": "截止前 1 毫秒可提交，正好到点未交者被拦截",
+      "parent": "api-107",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 143,
+        "title": "截止前 1 毫秒可提交，正好到点未交者被拦截"
+      }
+    },
+    {
+      "id": "api-161",
+      "layer": "http",
+      "file": "tests/http/assignments.test.mjs",
+      "expectation": "逾期草稿仍可保存，重启后未交计数和原成绩保持",
+      "parent": "api-107",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 161,
+        "title": "逾期草稿仍可保存，重启后未交计数和原成绩保持"
+      }
+    },
+    {
+      "id": "api-184",
+      "layer": "http",
+      "file": "tests/http/assignments.test.mjs",
+      "expectation": "慢请求跨过截止时刻，提交被拒但草稿仍可写入",
+      "parent": "api-107",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 184,
+        "title": "慢请求跨过截止时刻，提交被拒但草稿仍可写入"
+      }
+    },
+    {
+      "id": "api-209",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "真实 HTTP 师生流程、权限、统计与重启持久化",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 209,
+        "title": "真实 HTTP 师生流程、权限、统计与重启持久化"
+      }
+    },
+    {
+      "id": "api-227",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "登录、身份与来源保护",
+      "parent": "api-209",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 227,
+        "title": "登录、身份与来源保护"
+      }
+    },
+    {
+      "id": "api-235",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "教师创建学生、校验与重名处理",
+      "parent": "api-209",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 235,
+        "title": "教师创建学生、校验与重名处理"
+      }
+    },
+    {
+      "id": "api-249",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "发布并展示十道题，禁止学生发布和读取全班成绩",
+      "parent": "api-209",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 249,
+        "title": "发布并展示十道题，禁止学生发布和读取全班成绩"
+      }
+    },
+    {
+      "id": "api-262",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "草稿持久化、按会话隔离且不信任 student_id",
+      "parent": "api-209",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 262,
+        "title": "草稿持久化、按会话隔离且不信任 student_id"
+      }
+    },
+    {
+      "id": "api-274",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "服务器评分、重复提交、锁定答案及平均分",
+      "parent": "api-209",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 274,
+        "title": "服务器评分、重复提交、锁定答案及平均分"
+      }
+    },
+    {
+      "id": "api-290",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "新学生可见历史作业，统计计入当前名单",
+      "parent": "api-209",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 290,
+        "title": "新学生可见历史作业，统计计入当前名单"
+      }
+    },
+    {
+      "id": "api-298",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "重开无类别列的首版旧库，保留账号、会话、题目、草稿及成绩",
+      "parent": "api-209",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 298,
+        "title": "重开无类别列的首版旧库，保留账号、会话、题目、草稿及成绩"
+      }
+    },
+    {
+      "id": "api-313",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "延迟到达的草稿和重复提交不能覆盖已交结果",
+      "parent": "api-209",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 313,
+        "title": "延迟到达的草稿和重复提交不能覆盖已交结果"
+      }
+    },
+    {
+      "id": "api-343",
+      "layer": "http",
+      "file": "tests/http/journey.test.mjs",
+      "expectation": "退出注销服务端会话，密码不明文保存",
+      "parent": "api-209",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 343,
+        "title": "退出注销服务端会话，密码不明文保存"
+      }
+    },
+    {
+      "id": "api-354",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "INC-001 已有班级在合成迁移库副本上继续使用",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 354,
+        "title": "INC-001 已有班级在合成迁移库副本上继续使用"
+      }
+    },
+    {
+      "id": "api-367",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "原密码可登录，三份原题、六条成绩与一份草稿按原值读取",
+      "parent": "api-354",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 367,
+        "title": "原密码可登录，三份原题、六条成绩与一份草稿按原值读取"
+      }
+    },
+    {
+      "id": "api-398",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "混合题草稿续答、范围校验、提交与教师汇总",
+      "parent": "api-354",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 398,
+        "title": "混合题草稿续答、范围校验、提交与教师汇总"
+      }
+    },
+    {
+      "id": "api-422",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "未开始的乘除题仍校验 0–20，新发布仍是十道加减",
+      "parent": "api-354",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 422,
+        "title": "未开始的乘除题仍校验 0–20，新发布仍是十道加减"
+      }
+    },
+    {
+      "id": "api-440",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "旧班分班后原账号仍能回看历史成绩，旧题与原难度字段保持",
+      "parent": "api-354",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/api.test.mjs",
+        "line": 440,
+        "title": "旧班分班后原账号仍能回看历史成绩，旧题与原难度字段保持"
+      }
+    },
+    {
+      "id": "calendar-9",
+      "layer": "http",
+      "file": "tests/http/reports.test.mjs",
+      "expectation": "教师月历按北京时间发布日期归类、分班统计、月界和闰年，读取不改原数据",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/calendar.test.mjs",
+        "line": 9,
+        "title": "教师月历按北京时间发布日期归类、分班统计、月界和闰年，读取不改原数据"
+      }
+    },
+    {
+      "id": "corrections-30",
+      "layer": "migration",
+      "file": "tests/migration/preview-attempt.test.mjs",
+      "expectation": "沿用旧订正表，逐题接续编号并保留原答案、时间和请求记录",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/corrections.test.mjs",
+        "line": 30,
+        "title": "沿用旧订正表，逐题接续编号并保留原答案、时间和请求记录"
+      }
+    },
+    {
+      "id": "corrections-66",
+      "layer": "unit",
+      "file": "tests/unit/papers.test.mjs",
+      "expectation": "20 以内每道一步加减法都能换数，首题和连续再练均保留运算及进退位",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/corrections.test.mjs",
+        "line": 66,
+        "title": "20 以内每道一步加减法都能换数，首题和连续再练均保留运算及进退位"
+      }
+    },
+    {
+      "id": "corrections-85",
+      "layer": "http",
+      "file": "tests/http/mistakes.test.mjs",
+      "expectation": "订正正确后独立生成并批改同类新题，重试、重启和换账号均保留题目归属",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/corrections.test.mjs",
+        "line": 85,
+        "title": "订正正确后独立生成并批改同类新题，重试、重启和换账号均保留题目归属"
+      }
+    },
+    {
+      "id": "corrections-131",
+      "layer": "unit",
+      "file": "tests/unit/papers.test.mjs",
+      "expectation": "订正逐步讲解遵循可见括号、乘除优先和从左往右，保留原题",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/corrections.test.mjs",
+        "line": 131,
+        "title": "订正逐步讲解遵循可见括号、乘除优先和从左往右，保留原题"
+      }
+    },
+    {
+      "id": "corrections-146",
+      "layer": "http",
+      "file": "tests/http/mistakes.test.mjs",
+      "expectation": "错题本只收首次已交错题，订正独立计次、幂等、隔离并在重启后保留",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/corrections.test.mjs",
+        "line": 146,
+        "title": "错题本只收首次已交错题，订正独立计次、幂等、隔离并在重启后保留"
+      }
+    },
+    {
+      "id": "corrections-205",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "升级前 basic、advanced、空难度的原题草稿成绩不变，旧错题可独立订正",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/corrections.test.mjs",
+        "line": 205,
+        "title": "升级前 basic、advanced、空难度的原题草稿成绩不变，旧错题可独立订正"
+      }
+    },
+    {
+      "id": "drafts-12",
+      "layer": "http",
+      "file": "tests/http/submissions.test.mjs",
+      "expectation": "草稿版本防止旧窗口覆盖，响应丢失可重试，交卷锁定和会话重设后慢请求不再写入",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/drafts.test.mjs",
+        "line": 12,
+        "title": "草稿版本防止旧窗口覆盖，响应丢失可重试，交卷锁定和会话重设后慢请求不再写入"
+      }
+    },
+    {
+      "id": "drafts-36",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "旧库已有draft_revision保留版本和原草稿，可继续保存并重启；无版本旧草稿默认从零接续",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/drafts.test.mjs",
+        "line": 36,
+        "title": "旧库已有draft_revision保留版本和原草稿，可继续保存并重启；无版本旧草稿默认从零接续"
+      }
+    },
+    {
+      "id": "drafts-48",
+      "layer": "http",
+      "file": "tests/http/submissions.test.mjs",
+      "expectation": "晚到的旧版本草稿不能覆盖另一窗口刚保存的新答案",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/drafts.test.mjs",
+        "line": 48,
+        "title": "晚到的旧版本草稿不能覆盖另一窗口刚保存的新答案"
+      }
+    },
+    {
+      "id": "drafts-59",
+      "layer": "http",
+      "file": "tests/http/submissions.test.mjs",
+      "expectation": "确认漏题交卷按总题数评分，原卷、错题本、班级分析识别漏答，截止后仍可存草稿",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/drafts.test.mjs",
+        "line": 59,
+        "title": "确认漏题交卷按总题数评分，原卷、错题本、班级分析识别漏答，截止后仍可存草稿"
+      }
+    },
+    {
+      "id": "grade-export-8",
+      "layer": "http",
+      "file": "tests/http/export.test.mjs",
+      "expectation": "成绩工作簿按作业和班级导出，保留文本学号、数字零分和未交空单元格",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/grade-export.test.mjs",
+        "line": 8,
+        "title": "成绩工作簿按作业和班级导出，保留文本学号、数字零分和未交空单元格"
+      }
+    },
+    {
+      "id": "passwords-6",
+      "layer": "http",
+      "file": "tests/http/accounts.test.mjs",
+      "expectation": "学生用原密码改密，仅保留当前会话，初始短密码、错误参数与并发改密均安全处理",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/passwords.test.mjs",
+        "line": 6,
+        "title": "学生用原密码改密，仅保留当前会话，初始短密码、错误参数与并发改密均安全处理"
+      }
+    },
+    {
+      "id": "passwords-27",
+      "layer": "http",
+      "file": "tests/http/accounts.test.mjs",
+      "expectation": "教师按班级和学生编号重设同名学生，其他账号及原题草稿分数不变",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/passwords.test.mjs",
+        "line": 27,
+        "title": "教师按班级和学生编号重设同名学生，其他账号及原题草稿分数不变"
+      }
+    },
+    {
+      "id": "phase3-40",
+      "layer": "http",
+      "file": "tests/http/reports.test.mjs",
+      "expectation": "转班后按发布时班级查原卷和成绩，多班同卷只计一次，新班的个人记录保留老卷",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/phase3.test.mjs",
+        "line": 40,
+        "title": "转班后按发布时班级查原卷和成绩，多班同卷只计一次，新班的个人记录保留老卷"
+      }
+    },
+    {
+      "id": "phase3-82",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "旧多班库升级恢复单班原卷，无法归班的同卷保留个人记录，重复启动不改归属",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/phase3.test.mjs",
+        "line": 82,
+        "title": "旧多班库升级恢复单班原卷，无法归班的同卷保留个人记录，重复启动不改归属"
+      }
+    },
+    {
+      "id": "phase3-108",
+      "layer": "http",
+      "file": "tests/http/assignments.test.mjs",
+      "expectation": "个人限时：独立起点、幂等开始、全班截止取较早者及重启恢复",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/phase3.test.mjs",
+        "line": 108,
+        "title": "个人限时：独立起点、幂等开始、全班截止取较早者及重启恢复"
+      }
+    },
+    {
+      "id": "phase3-164",
+      "layer": "unit",
+      "file": "tests/unit/papers.test.mjs",
+      "expectation": "知识点生成：基础2步、提高3步，整除范围与每一步实际运算",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/phase3.test.mjs",
+        "line": 164,
+        "title": "知识点生成：基础2步、提高3步，整除范围与每一步实际运算"
+      }
+    },
+    {
+      "id": "phase3-191",
+      "layer": "http",
+      "file": "tests/http/assignments.test.mjs",
+      "expectation": "混合题配置经API校验并持久保存，年级知识点与难度可回看",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/phase3.test.mjs",
+        "line": 191,
+        "title": "混合题配置经API校验并持久保存，年级知识点与难度可回看"
+      }
+    },
+    {
+      "id": "phase3-206",
+      "layer": "http",
+      "file": "tests/http/assignments.test.mjs",
+      "expectation": "多班作业权限、同卷发布、分班统计与重启隔离",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/phase3.test.mjs",
+        "line": 206,
+        "title": "多班作业权限、同卷发布、分班统计与重启隔离"
+      }
+    },
+    {
+      "id": "previews-28",
+      "layer": "unit",
+      "file": "tests/unit/papers.test.mjs",
+      "expectation": "专项基础提高有明确区别，综合题两三类均分且保留范围整除与题序标签",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/previews.test.mjs",
+        "line": 28,
+        "title": "专项基础提高有明确区别，综合题两三类均分且保留范围整除与题序标签"
+      }
+    },
+    {
+      "id": "previews-60",
+      "layer": "http",
+      "file": "tests/http/assignments.test.mjs",
+      "expectation": "预览换卷不对学生可见，最终原样发布、并发重试幂等、教师隔离、过期重设及综合评分",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/previews.test.mjs",
+        "line": 60,
+        "title": "预览换卷不对学生可见，最终原样发布、并发重试幂等、教师隔离、过期重设及综合评分"
+      }
+    },
+    {
+      "id": "previews-104",
+      "layer": "migration",
+      "file": "tests/migration/preview-attempt.test.mjs",
+      "expectation": "接续每位老师一行的旧预览表，保留已有发布关联和旧原题草稿成绩",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/previews.test.mjs",
+        "line": 104,
+        "title": "接续每位老师一行的旧预览表，保留已有发布关联和旧原题草稿成绩"
+      }
+    },
+    {
+      "id": "previews-105-1",
+      "layer": "migration",
+      "file": "tests/migration/preview-attempt.test.mjs",
+      "expectation": "旧表形态 1",
+      "parent": "previews-104",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/previews.test.mjs",
+        "line": 105,
+        "title": "旧表形态 1",
+        "variant": "1"
+      }
+    },
+    {
+      "id": "previews-105-2",
+      "layer": "migration",
+      "file": "tests/migration/preview-attempt.test.mjs",
+      "expectation": "旧表形态 2",
+      "parent": "previews-104",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/previews.test.mjs",
+        "line": 105,
+        "title": "旧表形态 2",
+        "variant": "2"
+      }
+    },
+    {
+      "id": "previews-105-3",
+      "layer": "migration",
+      "file": "tests/migration/preview-attempt.test.mjs",
+      "expectation": "旧表形态 3",
+      "parent": "previews-104",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/previews.test.mjs",
+        "line": 105,
+        "title": "旧表形态 3",
+        "variant": "3"
+      }
+    },
+    {
+      "id": "records-27",
+      "layer": "http",
+      "file": "tests/http/reports.test.mjs",
+      "expectation": "教师按成绩名单读取原卷、已交逐题对错和未评分草稿，学生不能读取教师接口",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/records.test.mjs",
+        "line": 27,
+        "title": "教师按成绩名单读取原卷、已交逐题对错和未评分草稿，学生不能读取教师接口"
+      }
+    },
+    {
+      "id": "records-72",
+      "layer": "http",
+      "file": "tests/http/reports.test.mjs",
+      "expectation": "学生记录以北京时间发布日期筛选日期及知识点，兼容旧班级和已有难度题量字段",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/records.test.mjs",
+        "line": 72,
+        "title": "学生记录以北京时间发布日期筛选日期及知识点，兼容旧班级和已有难度题量字段"
+      }
+    },
+    {
+      "id": "roster-36",
+      "layer": "unit",
+      "file": "tests/unit/roster-file.test.mjs",
+      "expectation": "CSV 物理行号、BOM、换行、引号及重复行校验，学号不转数字",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/roster.test.mjs",
+        "line": 36,
+        "title": "CSV 物理行号、BOM、换行、引号及重复行校验，学号不转数字"
+      }
+    },
+    {
+      "id": "roster-48",
+      "layer": "unit",
+      "file": "tests/unit/roster-file.test.mjs",
+      "expectation": "Excel 样例以文本保存前导零，数字学号和异常范围有明确错误",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/roster.test.mjs",
+        "line": 48,
+        "title": "Excel 样例以文本保存前导零，数字学号和异常范围有明确错误"
+      }
+    },
+    {
+      "id": "roster-60",
+      "layer": "http",
+      "file": "tests/http/accounts.test.mjs",
+      "expectation": "逐行导入、同名不同学号、全局账号冲突与历史数据保护",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/roster.test.mjs",
+        "line": 60,
+        "title": "逐行导入、同名不同学号、全局账号冲突与历史数据保护"
+      }
+    },
+    {
+      "id": "roster-85",
+      "layer": "http",
+      "file": "tests/http/accounts.test.mjs",
+      "expectation": "Excel 真实HTTP导入及权限、空文件、大小与错误格式保护",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/roster.test.mjs",
+        "line": 85,
+        "title": "Excel 真实HTTP导入及权限、空文件、大小与错误格式保护"
+      }
+    },
+    {
+      "id": "roster-102",
+      "layer": "http",
+      "file": "tests/http/accounts.test.mjs",
+      "expectation": "并发导入同一学号只创建一次，不覆盖先创建的账号",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/roster.test.mjs",
+        "line": 102,
+        "title": "并发导入同一学号只创建一次，不覆盖先创建的账号"
+      }
+    },
+    {
+      "id": "ui-81",
+      "layer": "ui",
+      "file": "tests/ui/journey.test.mjs",
+      "expectation": "页面表单经独立前端代理完成师生全流程（DOM 环境，无视觉渲染）",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 81,
+        "title": "页面表单经独立前端代理完成师生全流程（DOM 环境，无视觉渲染）"
+      }
+    },
+    {
+      "id": "ui-84",
+      "layer": "ui",
+      "file": "tests/ui/journey.test.mjs",
+      "expectation": "静态资源、代理、CSP 和路径隔离",
+      "parent": "ui-81",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 84,
+        "title": "静态资源、代理、CSP 和路径隔离"
+      }
+    },
+    {
+      "id": "ui-93",
+      "layer": "ui",
+      "file": "tests/ui/journey.test.mjs",
+      "expectation": "教师登录错误提示、创建学生、重复账号错误与发布",
+      "parent": "ui-81",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 93,
+        "title": "教师登录错误提示、创建学生、重复账号错误与发布"
+      }
+    },
+    {
+      "id": "ui-116",
+      "layer": "ui",
+      "file": "tests/ui/journey.test.mjs",
+      "expectation": "学生保存、断网重试、未保存离开保护与刷新恢复",
+      "parent": "ui-81",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 116,
+        "title": "学生保存、断网重试、未保存离开保护与刷新恢复"
+      }
+    },
+    {
+      "id": "ui-143",
+      "layer": "ui",
+      "file": "tests/ui/journey.test.mjs",
+      "expectation": "未完成提示可返回补答、确认提交、逐题反馈及教师统计刷新",
+      "parent": "ui-81",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 143,
+        "title": "未完成提示可返回补答、确认提交、逐题反馈及教师统计刷新"
+      }
+    },
+    {
+      "id": "ui-165",
+      "layer": "ui",
+      "file": "tests/ui/journey.test.mjs",
+      "expectation": "页面加载失败显示重试，避免残留上个账号成绩",
+      "parent": "ui-81",
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 165,
+        "title": "页面加载失败显示重试，避免残留上个账号成绩"
+      }
+    },
+    {
+      "id": "ui-178",
+      "layer": "ui",
+      "file": "tests/ui/publish.test.mjs",
+      "expectation": "发布自选题型和题量，20 题续做草稿后答对 19 题显示 95 分",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 178,
+        "title": "发布自选题型和题量，20 题续做草稿后答对 19 题显示 95 分"
+      }
+    },
+    {
+      "id": "ui-217",
+      "layer": "ui",
+      "file": "tests/ui/workbook.test.mjs",
+      "expectation": "北京时间发布、页面到点保留答案、逾期存草稿和已交回看",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 217,
+        "title": "北京时间发布、页面到点保留答案、逾期存草稿和已交回看"
+      }
+    },
+    {
+      "id": "ui-279",
+      "layer": "ui",
+      "file": "tests/ui/publish.test.mjs",
+      "expectation": "教师整卷预览、换卷、修改重看与综合练习最后题序一致，学生一卷草稿和95分",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 279,
+        "title": "教师整卷预览、换卷、修改重看与综合练习最后题序一致，学生一卷草稿和95分"
+      }
+    },
+    {
+      "id": "ui-323",
+      "layer": "ui",
+      "file": "tests/ui/publish.test.mjs",
+      "expectation": "刷新恢复未发布预览，确认断网和回包丢失可重试，其他窗口换卷后旧预览停发",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 323,
+        "title": "刷新恢复未发布预览，确认断网和回包丢失可重试，其他窗口换卷后旧预览停发"
+      }
+    },
+    {
+      "id": "ui-354",
+      "layer": "ui",
+      "file": "tests/ui/publish.test.mjs",
+      "expectation": "旧预览表页面继续确认旧题、换卷及发布综合卷，原作业草稿成绩原样保留",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 354,
+        "title": "旧预览表页面继续确认旧题、换卷及发布综合卷，原作业草稿成绩原样保留"
+      }
+    },
+    {
+      "id": "ui-376",
+      "layer": "ui",
+      "file": "tests/ui/mistakes.test.mjs",
+      "expectation": "学生错题本跨作业归集，独立订正先隐答案、逐步反馈、重复练习并回看原卷",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 376,
+        "title": "学生错题本跨作业归集，独立订正先隐答案、逐步反馈、重复练习并回看原卷"
+      }
+    },
+    {
+      "id": "ui-418",
+      "layer": "ui",
+      "file": "tests/ui/mistakes.test.mjs",
+      "expectation": "学生订正 18 − 5 后直接换一道不退位减法，新题独立作答，领取与交答案都可重试",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 418,
+        "title": "学生订正 18 − 5 后直接换一道不退位减法，新题独立作答，领取与交答案都可重试"
+      }
+    },
+    {
+      "id": "ui-490",
+      "layer": "ui",
+      "file": "tests/ui/mistakes.test.mjs",
+      "expectation": "订正断网保留输入、响应丢失重试不重复计次，刷新隐答案且账号之间不串题",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 490,
+        "title": "订正断网保留输入、响应丢失重试不重复计次，刷新隐答案且账号之间不串题"
+      }
+    },
+    {
+      "id": "ui-523",
+      "layer": "ui",
+      "file": "tests/ui/mistakes.test.mjs",
+      "expectation": "旧班级学生从错题本订正历史混合题，原分数和答案仍可回看",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 523,
+        "title": "旧班级学生从错题本订正历史混合题，原分数和答案仍可回看"
+      }
+    },
+    {
+      "id": "ui-553",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "教师转班后能从原班成绩表和新班个人记录打开同一原卷，学生可自行回看",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 553,
+        "title": "教师转班后能从原班成绩表和新班个人记录打开同一原卷，学生可自行回看"
+      }
+    },
+    {
+      "id": "ui-589",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "教师在成绩页切班导出对应 Excel，下载失败可在原页重试",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 589,
+        "title": "教师在成绩页切班导出对应 Excel，下载失败可在原页重试"
+      }
+    },
+    {
+      "id": "ui-623",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "教师从成绩姓名查看原卷和未评分草稿，刷新、成绩表与月历往返保持上下文",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 623,
+        "title": "教师从成绩姓名查看原卷和未评分草稿，刷新、成绩表与月历往返保持上下文"
+      }
+    },
+    {
+      "id": "ui-663",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "个人练习记录按日期知识点查询、原卷返回保留筛选，同名学生和切班不混入",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 663,
+        "title": "个人练习记录按日期知识点查询、原卷返回保留筛选，同名学生和切班不混入"
+      }
+    },
+    {
+      "id": "ui-707",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "学生原卷与记录断网可重试，跨班或学生账号不能查看教师记录",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 707,
+        "title": "学生原卷与记录断网可重试，跨班或学生账号不能查看教师记录"
+      }
+    },
+    {
+      "id": "ui-727",
+      "layer": "ui",
+      "file": "tests/ui/mistakes.test.mjs",
+      "expectation": "在错题明细勾选部分学生，修改名单后重新预览，补练只在所选学生首页出现",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 727,
+        "title": "在错题明细勾选部分学生，修改名单后重新预览，补练只在所选学生首页出现"
+      }
+    },
+    {
+      "id": "ui-782",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "教师月历翻月、日期归类、分班统计与成绩往返保留班级日期",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 782,
+        "title": "教师月历翻月、日期归类、分班统计与成绩往返保留班级日期"
+      }
+    },
+    {
+      "id": "ui-840",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "月历断网重试、错误月份和日期、延迟响应不会串班",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 840,
+        "title": "月历断网重试、错误月份和日期、延迟响应不会串班"
+      }
+    },
+    {
+      "id": "ui-873",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "教师班级学情的加权均分、常错题、逐人原答案、原卷往返和换班范围",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 873,
+        "title": "教师班级学情的加权均分、常错题、逐人原答案、原卷往返和换班范围"
+      }
+    },
+    {
+      "id": "ui-919",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "学情无人提交与零分展示、断网重试、无效题号和延迟响应不串班",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 919,
+        "title": "学情无人提交与零分展示、断网重试、无效题号和延迟响应不串班"
+      }
+    },
+    {
+      "id": "ui-952",
+      "layer": "ui",
+      "file": "tests/ui/draft-recovery.test.mjs",
+      "expectation": "停笔自动保存零答案，保存中继续输入不丢失，旧版草稿版本接续并刷新恢复",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 952,
+        "title": "停笔自动保存零答案，保存中继续输入不丢失，旧版草稿版本接续并刷新恢复"
+      }
+    },
+    {
+      "id": "ui-968",
+      "layer": "ui",
+      "file": "tests/ui/draft-recovery.test.mjs",
+      "expectation": "单题超范围时自动保存其他题，保存并离开可选择修正或保留原值",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 968,
+        "title": "单题超范围时自动保存其他题，保存并离开可选择修正或保留原值"
+      }
+    },
+    {
+      "id": "ui-1008",
+      "layer": "ui",
+      "file": "tests/ui/draft-recovery.test.mjs",
+      "expectation": "保存并离开等待进行中的写入和最新修改，断网时留在作业页",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1008,
+        "title": "保存并离开等待进行中的写入和最新修改，断网时留在作业页"
+      }
+    },
+    {
+      "id": "ui-1044",
+      "layer": "ui",
+      "file": "tests/ui/draft-recovery.test.mjs",
+      "expectation": "自动保存遇到登录过期，重开浏览器后只有原账号可恢复最新输入",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1044,
+        "title": "自动保存遇到登录过期，重开浏览器后只有原账号可恢复最新输入"
+      }
+    },
+    {
+      "id": "ui-1086",
+      "layer": "ui",
+      "file": "tests/ui/draft-recovery.test.mjs",
+      "expectation": "共享会话切换账号后旧页面的保存被拦截，原账号登录回原卷并处理较新版本",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1086,
+        "title": "共享会话切换账号后旧页面的保存被拦截，原账号登录回原卷并处理较新版本"
+      }
+    },
+    {
+      "id": "ui-1118",
+      "layer": "ui",
+      "file": "tests/ui/draft-recovery.test.mjs",
+      "expectation": "登录中断后原卷已提交，恢复时显示批改结果并移除待恢复的答案",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1118,
+        "title": "登录中断后原卷已提交，恢复时显示批改结果并移除待恢复的答案"
+      }
+    },
+    {
+      "id": "ui-1146",
+      "layer": "ui",
+      "file": "tests/ui/draft-recovery.test.mjs",
+      "expectation": "自动草稿断网和响应丢失保留输入可重试，到截止后仍自动保存且保持未交",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1146,
+        "title": "自动草稿断网和响应丢失保留输入可重试，到截止后仍自动保存且保持未交"
+      }
+    },
+    {
+      "id": "ui-1161",
+      "layer": "ui",
+      "file": "tests/ui/draft-recovery.test.mjs",
+      "expectation": "两个窗口的自动草稿冲突暂停保存，保留本页答案或载入新草稿须明确选择",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1161,
+        "title": "两个窗口的自动草稿冲突暂停保存，保留本页答案或载入新草稿须明确选择"
+      }
+    },
+    {
+      "id": "ui-1174",
+      "layer": "ui",
+      "file": "tests/ui/workbook.test.mjs",
+      "expectation": "50 题交卷确认按顺序列出漏题，点击题号可直接补答，填 0 后更新清单",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1174,
+        "title": "50 题交卷确认按顺序列出漏题，点击题号可直接补答，填 0 后更新清单"
+      }
+    },
+    {
+      "id": "ui-1217",
+      "layer": "ui",
+      "file": "tests/ui/workbook.test.mjs",
+      "expectation": "漏题确认可返回补答，自动保存期间交卷顺序正确，80分原卷与错题本明确标注漏答",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1217,
+        "title": "漏题确认可返回补答，自动保存期间交卷顺序正确，80分原卷与错题本明确标注漏答"
+      }
+    },
+    {
+      "id": "ui-1234",
+      "layer": "ui",
+      "file": "tests/ui/roster.test.mjs",
+      "expectation": "学生自行改密与教师按学号重设同名学生，提示、权限、重新登录和草稿保留",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1234,
+        "title": "学生自行改密与教师按学号重设同名学生，提示、权限、重新登录和草稿保留"
+      }
+    },
+    {
+      "id": "ui-1254",
+      "layer": "ui",
+      "file": "tests/ui/roster.test.mjs",
+      "expectation": "名单文件上传、逐行反馈、刷新名单与前导零账号登录",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1254,
+        "title": "名单文件上传、逐行反馈、刷新名单与前导零账号登录"
+      }
+    },
+    {
+      "id": "ui-1294",
+      "layer": "ui",
+      "file": "tests/ui/roster.test.mjs",
+      "expectation": "导入后按姓名和学号搜索当前班，换班不混入同名学生，清空恢复全班",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1294,
+        "title": "导入后按姓名和学号搜索当前班，换班不混入同名学生，清空恢复全班"
+      }
+    },
+    {
+      "id": "ui-1327",
+      "layer": "ui",
+      "file": "tests/ui/roster.test.mjs",
+      "expectation": "班级页面建班分配学生、同卷发布和切班成绩互不混入",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1327,
+        "title": "班级页面建班分配学生、同卷发布和切班成绩互不混入"
+      }
+    },
+    {
+      "id": "ui-1368",
+      "layer": "ui",
+      "file": "tests/ui/publish.test.mjs",
+      "expectation": "混合练习表单按年级选择知识点与提高难度",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1368,
+        "title": "混合练习表单按年级选择知识点与提高难度"
+      }
+    },
+    {
+      "id": "ui-1387",
+      "layer": "ui",
+      "file": "tests/ui/workbook.test.mjs",
+      "expectation": "我的作业分组并按本人实际截止排序，已交优先于到期状态，打开首页时到点自动移组",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1387,
+        "title": "我的作业分组并按本人实际截止排序，已交优先于到期状态，打开首页时到点自动移组"
+      }
+    },
+    {
+      "id": "ui-1429",
+      "layer": "ui",
+      "file": "tests/ui/reports.test.mjs",
+      "expectation": "教师打开限时成绩表后能获知新开始的计时，每名学生到点单独标明不能提交",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1429,
+        "title": "教师打开限时成绩表后能获知新开始的计时，每名学生到点单独标明不能提交"
+      }
+    },
+    {
+      "id": "ui-1459",
+      "layer": "ui",
+      "file": "tests/ui/workbook.test.mjs",
+      "expectation": "个人限时页面：开始后倒计时、刷新续计、到时保留答案与保存草稿",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1459,
+        "title": "个人限时页面：开始后倒计时、刷新续计、到时保留答案与保存草稿"
+      }
+    },
+    {
+      "id": "ui-1487",
+      "layer": "ui",
+      "file": "tests/ui/workbook.test.mjs",
+      "expectation": "INC-001 师生页面显示历史算式、续做混合草稿并回看批改",
+      "parent": null,
+      "origin": {
+        "commit": "03fbb29",
+        "file": "tests/ui.test.mjs",
+        "line": 1487,
+        "title": "INC-001 师生页面显示历史算式、续做混合草稿并回看批改"
+      }
+    },
+    {
+      "id": "runner-discovery",
+      "file": "tests/unit/runner.test.mjs",
+      "layer": "unit",
+      "expectation": "递归执行并报告漏跑、跳过、重复、失败与语法错误",
+      "origin": null
+    },
+    {
+      "id": "transport",
+      "layer": "http",
+      "file": "tests/http/transport.test.mjs",
+      "expectation": "代理保留会话、静态资源策略与公共拒绝顺序",
+      "origin": null
+    },
+    {
+      "id": "operation-denials",
+      "layer": "http",
+      "file": "tests/http/transport.test.mjs",
+      "expectation": "逐项核对公开入口和受保护操作的拒绝响应",
+      "origin": null
+    },
+    {
+      "id": "ordinary-rollback",
+      "layer": "http",
+      "file": "tests/http/rollback.test.mjs",
+      "expectation": "发布中断后保留预览，重试只生成一份完整作业",
+      "origin": null
+    },
+    {
+      "id": "remedial-rollback",
+      "layer": "http",
+      "file": "tests/http/rollback.test.mjs",
+      "expectation": "发布中断后保留预览，重试只生成一份完整作业",
+      "origin": null
+    },
+    {
+      "id": "browser-classroom",
+      "layer": "browser",
+      "file": "tests/browser/classroom.spec.mjs",
+      "expectation": "教师预览发布，学生交卷后按班回看",
+      "origin": null
+    },
+    {
+      "id": "browser-drafts",
+      "layer": "browser",
+      "file": "tests/browser/drafts.spec.mjs",
+      "expectation": "双窗口解决冲突，重登后在手机宽度跳到第五十题",
+      "origin": null
+    },
+    {
+      "id": "browser-export",
+      "layer": "browser",
+      "file": "tests/browser/export.spec.mjs",
+      "expectation": "浏览器下载本班成绩并回读文本学号、零分和空值",
+      "origin": null
+    },
+    {
+      "id": "dao-report-roster",
+      "layer": "dao",
+      "file": "tests/dao/report-roster.test.mjs",
+      "expectation": "转班后全卷名单唯一、原班保留草稿",
+      "origin": null
+    },
+    {
+      "id": "service-reports",
+      "layer": "service",
+      "file": "tests/service/reports.test.mjs",
+      "expectation": "分班及全卷报告使用同一卷的原名单",
+      "origin": null
+    },
+    {
+      "id": "service-accounts",
+      "layer": "service",
+      "file": "tests/service/accounts.test.mjs",
+      "expectation": "作业时钟独立于身份，重设后旧会话失效",
+      "origin": null
+    },
+    {
+      "id": "dao-publication",
+      "layer": "dao",
+      "file": "tests/dao/publication.test.mjs",
+      "expectation": "班级关联失败回滚整卷，下次发布可用",
+      "origin": null
+    },
+    {
+      "id": "service-publish",
+      "layer": "service",
+      "file": "tests/service/publish.test.mjs",
+      "expectation": "预览按教师隔离，重复确认沿用题序和作业号",
+      "origin": null
+    },
+    {
+      "id": "dao-submission",
+      "layer": "dao",
+      "file": "tests/dao/submission.test.mjs",
+      "expectation": "同版本只写一次，交卷后条件更新失败且重开保留",
+      "origin": null
+    },
+    {
+      "id": "service-work",
+      "layer": "service",
+      "file": "tests/service/work.test.mjs",
+      "expectation": "开始幂等、到点可存稿，首次交卷锁定",
+      "origin": null
+    },
+    {
+      "id": "unit-work",
+      "layer": "unit",
+      "file": "tests/unit/work-rules.test.mjs",
+      "expectation": "毫秒截止、零答案和百分制漏答计分",
+      "origin": null
+    },
+    {
+      "id": "service-mistakes",
+      "layer": "service",
+      "file": "tests/service/mistakes.test.mjs",
+      "expectation": "订正、同类练习及点名补练各自保存，首次成绩可复查",
+      "origin": null
+    },
+    {
+      "id": "migration-reopen",
+      "layer": "migration",
+      "file": "tests/migration/class-history.test.mjs",
+      "expectation": "旧库升级后二次打开十四张表逐列一致",
+      "origin": null
+    },
+    {
+      "id": "ui-dispose-flight",
+      "layer": "ui",
+      "file": "tests/ui/draft-recovery.test.mjs",
+      "expectation": "双窗口独立，旧作答页卸载后迟到回包不会更新新挂载",
+      "origin": null
+    },
+    {
+      "id": "ui-navigation-race",
+      "layer": "ui",
+      "file": "tests/ui/roster.test.mjs",
+      "expectation": "后返回的旧班级名单不覆盖新班",
+      "origin": null
+    },
+    {
+      "id": "http-precedence",
+      "layer": "http",
+      "file": "tests/http/transport.test.mjs",
+      "expectation": "同一路径遇到角色、资源与请求体错误时保留原响应顺序",
+      "origin": null
+    },
+    {
+      "id": "ui-routes",
+      "layer": "ui",
+      "file": "tests/ui/journey.test.mjs",
+      "expectation": "页面深链接双向保留班级、题号、来源和空日期",
+      "origin": null
+    }
+  ],
+  "operations": [
+    {
+      "method": "GET",
+      "pathTemplate": "/health",
+      "successCaseIds": [
+        "transport"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "transport"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/login",
+      "successCaseIds": [
+        "api-227"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "api-227"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/me",
+      "successCaseIds": [
+        "api-227"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "transport"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/logout",
+      "successCaseIds": [
+        "api-343"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials"
+      ]
+    },
+    {
+      "method": "PUT",
+      "pathTemplate": "/me/password",
+      "successCaseIds": [
+        "passwords-6"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "passwords-6"
+      ]
+    },
+    {
+      "method": "PUT",
+      "pathTemplate": "/students/:sid/password",
+      "successCaseIds": [
+        "passwords-27"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "passwords-27"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/classes",
+      "successCaseIds": [
+        "transport"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "phase3-206"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/classes",
+      "successCaseIds": [
+        "phase3-206"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "phase3-206"
+      ]
+    },
+    {
+      "method": "PUT",
+      "pathTemplate": "/classes/:cid",
+      "successCaseIds": [
+        "transport"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "transport",
+        "phase3-206",
+        "http-precedence"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/students",
+      "successCaseIds": [
+        "roster-60"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "api-235"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/students",
+      "successCaseIds": [
+        "api-235"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "api-235"
+      ]
+    },
+    {
+      "method": "PUT",
+      "pathTemplate": "/students/:sid",
+      "successCaseIds": [
+        "phase3-40"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "phase3-206"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/students/import",
+      "successCaseIds": [
+        "roster-60"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "roster-85"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/practice-options",
+      "successCaseIds": [
+        "transport"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "http-precedence"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/assignment-previews/current",
+      "successCaseIds": [
+        "previews-60"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "previews-60"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/assignment-previews",
+      "successCaseIds": [
+        "previews-60"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "previews-60"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/assignment-previews/:token/publish",
+      "successCaseIds": [
+        "ordinary-rollback"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "previews-60",
+        "ordinary-rollback"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/assignments",
+      "successCaseIds": [
+        "api-249"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "phase3-206",
+        "api-249"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/assignments",
+      "successCaseIds": [
+        "phase3-206"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "api-227"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/assignments/:id",
+      "successCaseIds": [
+        "api-249"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "api-249"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/assignments/:id/start",
+      "successCaseIds": [
+        "phase3-108"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "phase3-108",
+        "phase3-206"
+      ]
+    },
+    {
+      "method": "PUT",
+      "pathTemplate": "/assignments/:id/draft",
+      "successCaseIds": [
+        "drafts-12"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "drafts-12",
+        "phase3-206"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/assignments/:id/submit",
+      "successCaseIds": [
+        "drafts-12"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "api-262",
+        "phase3-206",
+        "drafts-12",
+        "http-precedence"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/assignments/:id/report",
+      "successCaseIds": [
+        "api-274"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "api-249",
+        "phase3-206",
+        "http-precedence"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/assignments/:id/report.xlsx",
+      "successCaseIds": [
+        "grade-export-8"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "grade-export-8",
+        "http-precedence"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/assignments/:id/students/:sid",
+      "successCaseIds": [
+        "records-27"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "records-27"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/students/:sid/history",
+      "successCaseIds": [
+        "records-72"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "records-72"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/students/:sid/history/:id",
+      "successCaseIds": [
+        "phase3-40"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "phase3-40"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/calendar",
+      "successCaseIds": [
+        "calendar-9"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "calendar-9"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/analytics",
+      "successCaseIds": [
+        "analytics-100"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "analytics-132",
+        "analytics-100"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/mistakes",
+      "successCaseIds": [
+        "corrections-146"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "corrections-146"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/mistakes/:id/:n",
+      "successCaseIds": [
+        "corrections-146"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "corrections-146"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/mistakes/:id/:n/original",
+      "successCaseIds": [
+        "corrections-146"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "corrections-146"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/mistakes/:id/:n/attempts",
+      "successCaseIds": [
+        "corrections-146"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "corrections-146"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/mistakes/:id/:n/attempts",
+      "successCaseIds": [
+        "corrections-146"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "corrections-146"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/mistakes/:id/:n/practice",
+      "successCaseIds": [
+        "corrections-85"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "corrections-85"
+      ]
+    },
+    {
+      "method": "GET",
+      "pathTemplate": "/mistakes/:id/:n/practice/:pid",
+      "successCaseIds": [
+        "corrections-85"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "corrections-85"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/mistakes/:id/:n/practice/:pid",
+      "successCaseIds": [
+        "corrections-85"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "corrections-85"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/analytics/remedial-previews",
+      "successCaseIds": [
+        "analytics-49"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "analytics-49"
+      ]
+    },
+    {
+      "method": "POST",
+      "pathTemplate": "/analytics/remedial-previews/:token/publish",
+      "successCaseIds": [
+        "remedial-rollback"
+      ],
+      "rejectionCaseIds": [
+        "operation-denials",
+        "analytics-49",
+        "remedial-rollback"
+      ]
+    }
+  ]
+}
